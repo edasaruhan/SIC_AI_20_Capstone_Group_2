@@ -1,0 +1,12 @@
+pandas
+numpy
+pyarrow
+requests
+requests-cache
+openmeteo-requests
+matplotlib
+pvlib
+lightgbm
+scikit-learn
+shap
+streamlit
